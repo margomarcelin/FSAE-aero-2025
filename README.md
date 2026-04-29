@@ -18,7 +18,7 @@ Tools: STAR CCM+ | Goal: optimize L/D ratio
 Full aero philosophy and design brief for the 2025/2026 car.
 
 ## Tools & skills
-- CFD: STAR CCM+ Fluent (learning)
+- CFD: STAR CCM+ (learning)
 - CAD: SIEMENS NX
 - Data analysis: Python, Excel
 - Documentation: GitHub
